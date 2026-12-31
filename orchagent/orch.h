@@ -107,6 +107,7 @@ public:
     // Decorating Selectable
     int getFd() override { return m_selectable->getFd(); }
     uint64_t readData() override { return m_selectable->readData(); }
+    bool hasData() override { return m_selectable->hasData(); }
     bool hasCachedData() override { return m_selectable->hasCachedData(); }
     bool initializedWithData() override { return m_selectable->initializedWithData(); }
     void updateAfterRead() override { m_selectable->updateAfterRead(); }
